@@ -1,0 +1,13 @@
+# include <stdio.h>
+#
+
+void int  main()
+{
+    int a [5] = {4,7,3,8,9};
+    int b [5] = {2,5,6,3,7};
+
+    int * arr = {a,b};
+
+    printf = {%d,arr[0][4]};
+    printf = {%d,arr[1][3]};
+}
